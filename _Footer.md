@@ -1,1 +1,1 @@
-[SimpleMenu Download Location, Click Here!(https://forum.fivem.net/t/simplemenu-now-with-ace-permissions-uses-requires-nativeui-lua/324733)
+[SimpleMenu Download Location, Click Here!](https://forum.fivem.net/t/simplemenu-now-with-ace-permissions-uses-requires-nativeui-lua/324733)
