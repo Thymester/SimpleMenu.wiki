@@ -27,3 +27,19 @@ NOTE: To uncomment take out "--[[" and "]]"
 2: Go to line 1683 and uncomment it
 
 3: Go to line 1689 and uncomment it which is commented from 1689 --> 1693 (Remove "--[[" and "]]")
+
+## How to enable Custom Car & Ped Spawning
+
+### For Custom Car Spawns
+
+1: Uncomment lines 385 & 387 (To uncomment remove "--")
+
+2: Uncomment lines 393 -> 397 (To uncomment remove "--[[" and "]]")
+
+### For Custom Ped Spawns
+
+1: Uncomment lines 1286 & 1288 (To uncomment remove "--")
+
+2: Uncomment lines 1294 -> 1298 (To uncomment remove "--[[" and "]]")
+
+To add the Custom Peds and Custom Cars follow the templates located on lines 310 & 1234
